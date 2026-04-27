@@ -1,0 +1,6 @@
+@GP_INFO_TASK2_HostAddress = http://localhost:5058
+
+GET {{GP_INFO_TASK2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
